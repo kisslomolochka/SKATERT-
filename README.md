@@ -35,3 +35,12 @@ Android-приложение на Kotlin + Jetpack Compose по концепци
 - `app/src/main/java/ru/skatert/app/MainActivity.kt` — Compose UI, экраны и ViewModel.
 - `supabase/schema.sql` — PostgreSQL схема, связи, индексы и базовые RLS-политики.
 - `.github/workflows/android.yml` — автоматическая сборка APK.
+
+
+## Фирменный логотип и иконка
+- Основной логотип: `branding/skatert-logo.png`.
+- Квадратная иллюстрация: `branding/skatert-logo-artwork.png`.
+- Иконка Android уже подключена: `app/src/main/res/mipmap-nodpi/ic_launcher.webp`.
+- Изображение для экранов приложения: `app/src/main/res/drawable-nodpi/skatert_logo.png`.
+
+Если переносите файлы вручную в другой репозиторий, сохраните указанную структуру каталогов. Иконка назначена в `app/src/main/AndroidManifest.xml`.
